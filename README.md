@@ -2,6 +2,8 @@
 
 A specialized ETW (Event Tracing for Windows) monitoring tool that traces the Microsoft-Windows-Kernel-EventTracing provider for Event ID 8.
 
+This event shows the registration of an ETW provider by a specific process.
+
 ## Features
 
 - Monitors the Microsoft-Windows-Kernel-EventTracing provider (GUID: {b675ec37-bdb6-4648-bc92-f3fdc74d3ca2})
@@ -10,8 +12,8 @@ A specialized ETW (Event Tracing for Windows) monitoring tool that traces the Mi
 - Interactive table interface with real-time updates, search, and auto-scroll
 - Optional file output support
 - Optional Windows Event Log integration (silent background operation)
-- Process name resolution from Process IDs
-- Provider name resolution from GUIDs
+- Process name resolution from Process IDs, when the process lives long enough.
+- Provider name resolution from GUIDs, if the provider is known and registered. 
 
 ## Usage
 
